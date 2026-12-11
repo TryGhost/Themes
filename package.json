@@ -30,7 +30,7 @@
         "postcss": "8.5.34",
         "postcss-easy-import": "4.0.0",
         "pump": "3.0.4",
-        "yargs": "18.2.0"
+        "yargs": "18.2.1"
     },
     "browserslist": [
         "defaults"
