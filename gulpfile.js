@@ -15,7 +15,7 @@ const beeper = require('beeper');
 const zip = require('gulp-zip');
 
 // postcss plugins
-const easyimport = require('postcss-easy-import');
+const postcssImport = require('postcss-import');
 const autoprefixer = require('autoprefixer');
 const cssnano = require('cssnano');
 
@@ -54,7 +54,7 @@ function doCSS(path, done) {
     pump([
         src(`${path}/assets/css/screen.css`, {sourcemaps: true}),
         postcss([
-            easyimport,
+            postcssImport,
             autoprefixer(),
             cssnano()
         ]),
@@ -162,7 +162,7 @@ function main(done) {
             const t = (cb) => pump([
                 src(`${path}/assets/css/screen.css`, {sourcemaps: true}),
                 postcss([
-                    easyimport,
+                    postcssImport,
                     autoprefixer(),
                     cssnano()
                 ]),
@@ -181,7 +181,7 @@ function main(done) {
             const t = (cb) => pump([
                 src(`${path}/assets/css/screen.css`, {sourcemaps: true}),
                 postcss([
-                    easyimport,
+                    postcssImport,
                     autoprefixer(),
                     cssnano()
                 ]),
