@@ -198,8 +198,8 @@ importers:
         specifier: 10.2.0
         version: 10.2.0(postcss@8.5.35)
       glob:
-        specifier: 15.0.10
-        version: 15.0.10
+        specifier: 15.0.11
+        version: 15.0.11
       gscan:
         specifier: 6.8.0
         version: 6.8.0(bare-buffer@3.7.3)(supports-color@7.2.0)
@@ -1602,8 +1602,8 @@ packages:
     resolution: {integrity: sha512-wGM28Ehmcnk2NqRORXFOTOR064L4imSw3EeOqU5bIwUf62eXGwg89WivH6VMahL8zlQHeodzvHpXplrqzrz3Nw==}
     engines: {node: '>= 10.13.0'}
 
-  glob@15.0.10:
-    resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
+  glob@15.0.11:
+    resolution: {integrity: sha512-MmWlt9JQWYHxIdc/963VxCNq92+3+N3urJ5rTzMba3qwHxL8GLUww7++vWLluJiA3B2kUus3/pQpZ0w9r07GyQ==}
     engines: {node: 20 || >=22}
 
   global-modules@1.0.0:
@@ -2923,7 +2923,7 @@ snapshots:
       async-done: 2.0.0
       chokidar: 3.6.0
 
-  glob@15.0.10:
+  glob@15.0.11:
     dependencies:
       minimatch: 11.0.22
       path-scurry: 4.1.5
