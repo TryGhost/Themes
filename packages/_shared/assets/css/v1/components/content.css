@@ -106,7 +106,7 @@ is the very first element in the post content */
 
 .gh-content table:not(.gist table) {
     display: inline-block;
-    width: auto;
+    width: fit-content;
     max-width: 100%;
     overflow-x: auto;
     font-family: var(--font-sans);
