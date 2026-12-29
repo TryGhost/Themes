@@ -134,13 +134,13 @@ is the very first element in the post content */
 }
 
 .gh-content table:not(.gist table) td:first-child {
-    background-image: linear-gradient(to right, rgba(255,255,255, 1) 50%, rgba(255,255,255, 0) 100%);
+    background-image: linear-gradient(to right, var(--color-white) 50%, transparent 100%);
     background-repeat: no-repeat;
     background-size: 20px 100%;
 }
 
 .gh-content table:not(.gist table) td:last-child {
-    background-image: linear-gradient(to left, rgba(255,255,255, 1) 50%, rgba(255,255,255, 0) 100%);
+    background-image: linear-gradient(to left, var(--color-white) 50%, transparent 100%);
     background-repeat: no-repeat;
     background-position: 100% 0;
     background-size: 20px 100%;
@@ -149,7 +149,6 @@ is the very first element in the post content */
 .gh-content table:not(.gist table) th {
     font-size: 1.2rem;
     font-weight: 700;
-    color: var(--color-darkgrey);
     text-align: left;
     text-transform: uppercase;
     letter-spacing: 0.2px;
