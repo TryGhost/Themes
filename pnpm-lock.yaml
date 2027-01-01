@@ -198,8 +198,8 @@ importers:
         specifier: 10.3.0
         version: 10.3.0(postcss@8.5.35)
       glob:
-        specifier: 15.0.19
-        version: 15.0.19
+        specifier: 15.0.20
+        version: 15.0.20
       gscan:
         specifier: 6.8.0
         version: 6.8.0(bare-buffer@3.7.4)(supports-color@7.2.0)
@@ -1607,8 +1607,8 @@ packages:
     resolution: {integrity: sha512-wGM28Ehmcnk2NqRORXFOTOR064L4imSw3EeOqU5bIwUf62eXGwg89WivH6VMahL8zlQHeodzvHpXplrqzrz3Nw==}
     engines: {node: '>= 10.13.0'}
 
-  glob@15.0.19:
-    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   global-modules@1.0.0:
@@ -1864,8 +1864,8 @@ packages:
     resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
-  minimatch@11.0.30:
-    resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
+  minimatch@11.0.31:
+    resolution: {integrity: sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -2930,9 +2930,9 @@ snapshots:
       async-done: 2.0.0
       chokidar: 3.6.0
 
-  glob@15.0.19:
+  glob@15.0.20:
     dependencies:
-      minimatch: 11.0.30
+      minimatch: 11.0.31
       path-scurry: 4.1.8
 
   global-modules@1.0.0:
@@ -3210,7 +3210,7 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.1.13
       brace-expansion: 5.1.6
 
-  minimatch@11.0.30:
+  minimatch@11.0.31:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
