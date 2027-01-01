@@ -73,6 +73,11 @@
     background-color: var(--dark-mode-bg-color) !important;
 }
 
+.dark-mode .gh-content table:not(.gist table) {
+    --color-white: var(--dark-mode-bg-color);
+    --color-light-gray: var(--dark-mode-border-color);
+}
+
 .dark-mode .sep::after {
     background-color: var(--dark-mode-border-color);
 }

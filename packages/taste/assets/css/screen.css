@@ -9,6 +9,14 @@ body {
     background-color: var(--background-color);
 }
 
+.gh-content table:not(.gist table) {
+    --color-white: var(--background-color);
+}
+
+.has-light-text .gh-content table:not(.gist table) {
+    --color-light-gray: var(--color-border);
+}
+
 .is-font-serif:not([class*=" gh-font-heading"]):not([class^="gh-font-heading"]):not([class*=" gh-font-body"]):not([class^="gh-font-body"]) {
     --font-multiplier: 1.1;
 

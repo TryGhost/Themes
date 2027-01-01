@@ -18,6 +18,14 @@ body {
     background-color: var(--background-color);
 }
 
+.gh-content table:not(.gist table) {
+    --color-white: var(--background-color);
+}
+
+.has-light-text .gh-content table:not(.gist table) {
+    --color-light-gray: var(--color-border);
+}
+
 .is-font-narrow:not([class*=" gh-font-heading"]):not([class^="gh-font-heading"]):not([class*=" gh-font-body"]):not([class^="gh-font-body"]) {
     font-variation-settings: "wdth" 100;
 }

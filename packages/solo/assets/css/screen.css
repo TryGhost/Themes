@@ -28,6 +28,14 @@ body {
     background-color: var(--background-color);
 }
 
+.gh-content table:not(.gist table) {
+    --color-white: var(--background-color);
+}
+
+.has-light-text .gh-content table:not(.gist table) {
+    --color-light-gray: var(--color-border);
+}
+
 .gh-main {
     padding-top: clamp(4.8rem, 4rem + 2.5vw, 8rem);
 }
